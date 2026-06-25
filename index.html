@@ -1,0 +1,502 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SqlDBM - Enterprise Data Modeling & Governance Platform</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+.header{
+    background:#1f4e79;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.section{
+    background:white;
+    margin-bottom:20px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+h1,h2,h3{
+    color:#1f4e79;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th{
+    background:#1f4e79;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+.architecture{
+    background:#eef5ff;
+    border-left:5px solid #1f4e79;
+    padding:20px;
+    margin-top:15px;
+    font-family:monospace;
+    white-space:pre-line;
+}
+
+.benefit{
+    background:#f9fbff;
+    border-left:5px solid #4CAF50;
+    padding:15px;
+    margin-top:15px;
+}
+
+.highlight{
+    background:#fff3cd;
+    padding:15px;
+    border-left:5px solid #ff9800;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#1f4e79;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>SqlDBM</h1>
+    <h2>Enterprise Data Modeling, Metadata Management & Governance Platform</h2>
+</div>
+
+<div class="container">
+
+<div class="section">
+<h2>Executive Summary</h2>
+
+<p>
+SqlDBM is a cloud-native data modeling platform used by Data Architects,
+Data Modelers, Data Engineers, Analysts, and Governance teams to design,
+document, manage, and govern enterprise data models.
+</p>
+
+<p>
+It serves as the central source of truth for data architecture by providing
+visual data models, metadata management, lineage, documentation, governance,
+and integration with modern data platforms such as Snowflake, Databricks,
+dbt, BigQuery, Synapse, and Redshift.
+</p>
+
+<div class="highlight">
+<b>Key Message:</b><br><br>
+SqlDBM does NOT replace dbt.<br>
+SqlDBM defines what the data model should look like.<br>
+dbt defines how the data is transformed to become that model.
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Where SqlDBM Fits in the Modern Data Platform</h2>
+
+<div class="architecture">
+
+Business Requirements
+          ↓
+Data Architecture & Modeling
+          ↓
+       SqlDBM
+          ↓
+Metadata / YAML / DDL
+          ↓
+dbt Transformations
+          ↓
+Snowflake / Databricks
+          ↓
+Power BI / Tableau / Analytics
+
+</div>
+
+<p>
+SqlDBM sits between business requirements and engineering implementation.
+It provides the architectural blueprint that engineers use to build
+the physical data warehouse.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Typical Data Platform Without SqlDBM</h2>
+
+<div class="architecture">
+
+Source Systems
+      ↓
+ETL / ELT
+      ↓
+dbt Models
+      ↓
+Snowflake
+      ↓
+Reports
+
+</div>
+
+<h3>Common Challenges</h3>
+
+<ul>
+<li>No centralized documentation</li>
+<li>Inconsistent naming conventions</li>
+<li>Difficult onboarding for new engineers</li>
+<li>Duplicate data models</li>
+<li>Limited governance visibility</li>
+<li>Knowledge trapped with individuals</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Typical Data Platform With SqlDBM</h2>
+
+<div class="architecture">
+
+Source Systems
+      ↓
+SqlDBM
+(Data Model Repository)
+      ↓
+dbt + ETL + ELT
+      ↓
+Snowflake
+      ↓
+Analytics
+
+</div>
+
+<h3>Benefits</h3>
+
+<ul>
+<li>Single source of truth</li>
+<li>Standardized architecture</li>
+<li>Business-friendly visual models</li>
+<li>Improved governance</li>
+<li>Metadata management</li>
+<li>AI-ready architecture</li>
+<li>Faster onboarding</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Core Capabilities of SqlDBM</h2>
+
+<table>
+<tr>
+<th>Capability</th>
+<th>Description</th>
+</tr>
+
+<tr>
+<td>Data Modeling</td>
+<td>Create logical and physical data models visually.</td>
+</tr>
+
+<tr>
+<td>ER Diagrams</td>
+<td>Visual representation of entities and relationships.</td>
+</tr>
+
+<tr>
+<td>Metadata Management</td>
+<td>Maintain business definitions, ownership and classifications.</td>
+</tr>
+
+<tr>
+<td>Documentation</td>
+<td>Automatically document tables and columns.</td>
+</tr>
+
+<tr>
+<td>DDL Generation</td>
+<td>Generate database scripts.</td>
+</tr>
+
+<tr>
+<td>Version Control</td>
+<td>Track model changes and revisions.</td>
+</tr>
+
+<tr>
+<td>Lineage</td>
+<td>Understand upstream and downstream dependencies.</td>
+</tr>
+
+<tr>
+<td>dbt Integration</td>
+<td>Generate dbt YAML metadata.</td>
+</tr>
+
+<tr>
+<td>Governance</td>
+<td>Support ownership, stewardship and compliance.</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+
+<h2>SqlDBM vs dbt</h2>
+
+<table>
+
+<tr>
+<th>Feature</th>
+<th>SqlDBM</th>
+<th>dbt</th>
+</tr>
+
+<tr>
+<td>Visual Data Modeling</td>
+<td>✓</td>
+<td>✗</td>
+</tr>
+
+<tr>
+<td>ER Diagrams</td>
+<td>✓</td>
+<td>✗</td>
+</tr>
+
+<tr>
+<td>Metadata Management</td>
+<td>✓</td>
+<td>Limited</td>
+</tr>
+
+<tr>
+<td>Documentation</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>Generate YAML</td>
+<td>✓</td>
+<td>N/A</td>
+</tr>
+
+<tr>
+<td>SQL Transformations</td>
+<td>✗</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>Incremental Models</td>
+<td>✗</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>Materializations</td>
+<td>✗</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<td>Testing Execution</td>
+<td>✗</td>
+<td>✓</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+
+<h2>How SqlDBM Helps Data Engineers</h2>
+
+<div class="benefit">
+<b>1. Faster Development</b><br>
+Engineers spend less time understanding schemas and more time building solutions.
+</div>
+
+<div class="benefit">
+<b>2. Better Understanding of Relationships</b><br>
+Fact and dimension relationships are visually documented.
+</div>
+
+<div class="benefit">
+<b>3. Reduced Duplication</b><br>
+Teams can reuse existing models rather than creating new ones.
+</div>
+
+<div class="benefit">
+<b>4. Easier Impact Analysis</b><br>
+Changes can be assessed before implementation.
+</div>
+
+<div class="benefit">
+<b>5. Better Collaboration</b><br>
+Architects, Engineers and Analysts work from the same model.
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>How SqlDBM Supports Medallion Architecture</h2>
+
+<div class="architecture">
+
+Bronze Layer
+ ├─ Raw CRM Data
+ ├─ Raw Contact Center Data
+
+Silver Layer
+ ├─ Cleansed Customers
+ ├─ Cleansed Conversations
+
+Gold Layer
+ ├─ Customer Experience Mart
+ ├─ Agent Performance Mart
+ ├─ Executive Reporting Mart
+
+</div>
+
+<p>
+SqlDBM allows architects to visually organize and document relationships
+between Bronze, Silver, and Gold layers, improving transparency and governance.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>AI and Future State Architecture</h2>
+
+<div class="architecture">
+
+SqlDBM Metadata
+          ↓
+AI Copilot
+          ↓
+Generate dbt YAML
+          ↓
+Generate SQL Templates
+          ↓
+Engineer Review
+          ↓
+Deployment
+
+</div>
+
+<p>
+As organizations adopt AI-assisted engineering, SqlDBM becomes increasingly
+valuable because AI performs best when rich metadata and well-defined models
+are available.
+</p>
+
+<p>
+AI may generate portions of dbt SQL, but engineers remain responsible for:
+</p>
+
+<ul>
+<li>Business rules</li>
+<li>Data quality</li>
+<li>Performance optimization</li>
+<li>Incremental loading strategies</li>
+<li>Exception handling</li>
+<li>Production support</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Ideal Enterprise Use Cases</h2>
+
+<ul>
+<li>Snowflake Data Warehouses</li>
+<li>Databricks Lakehouses</li>
+<li>dbt Transformation Projects</li>
+<li>Medallion Architectures</li>
+<li>Data Governance Programs</li>
+<li>Metadata Management Initiatives</li>
+<li>Data Catalog Integrations</li>
+<li>Enterprise Modernization Projects</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>Final Conclusion</h2>
+
+<p>
+SqlDBM is best viewed as the architectural and governance layer of the modern
+data platform.
+</p>
+
+<p>
+It provides a centralized repository for data models, metadata, lineage,
+documentation, governance, and collaboration.
+</p>
+
+<p>
+While it can generate DDL and dbt YAML, it does not replace dbt
+transformations. Instead, it complements dbt by providing the blueprint
+from which engineers build reliable and governed data solutions.
+</p>
+
+<div class="highlight">
+<b>One-Line Summary:</b><br><br>
+SqlDBM defines the architecture, metadata, and governance of the data platform,
+while dbt implements the transformation logic that brings those models to life.
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+Enterprise Data Modeling with SqlDBM | Data Architecture Reference Guide
+</div>
+
+</body>
+</html>
+```
